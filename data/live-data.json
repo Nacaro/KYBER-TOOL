@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T01:37:07.958440+00:00",
+  "updatedAt": "2026-12-06T10:12:43.292317+00:00",
   "source": "gonk.tools",
   "status": "live",
   "deal": {
-    "name": "Groundmech",
+    "name": "MO-Trak",
     "variant": "",
-    "rarity": "Epic",
+    "rarity": "Mythic",
     "secondsRemaining": null
   }
 }
