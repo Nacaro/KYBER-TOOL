@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T04:01:56.497328+00:00",
+  "updatedAt": "2026-12-10T19:32:16.401281+00:00",
   "source": "gonk.tools",
   "status": "live",
   "deal": {
-    "name": "R7",
+    "name": "RIC-1200",
     "variant": "",
-    "rarity": "Legendary",
+    "rarity": "Mythic",
     "secondsRemaining": null
   }
 }
