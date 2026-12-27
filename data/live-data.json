@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T15:59:57.899183+00:00",
+  "updatedAt": "2026-12-27T20:35:06.394972+00:00",
   "source": "gonk.tools",
   "status": "live",
   "deal": {
-    "name": "B2 Heavy",
+    "name": "RIC-1200",
     "variant": "",
-    "rarity": "Epic",
+    "rarity": "Mythic",
     "secondsRemaining": null
   }
 }
